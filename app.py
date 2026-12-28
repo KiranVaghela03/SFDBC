@@ -2,7 +2,7 @@ import io
 import pandas as pd
 import streamlit as st
 from core/bearing_capacity import calculate_bearing_capacity
-from core.settlement import immediate_elastic_settlement, consolidation_settlement, layered_elastic_settlement
+from core/settlement import immediate_elastic_settlement, consolidation_settlement, layered_elastic_settlement
 from reportlab.lib.pagesizes import A4
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle
 from reportlab.lib import colors
